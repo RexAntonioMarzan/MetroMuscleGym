@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #0a0f1c;
+        color: #f1f1f1;
+        margin: 0;
+        padding: 0;
+    }
+
+    section.contact {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        text-align: center;
+    }
+
+    .contact h2 {
+        font-size: 2.8rem;
+        color: #ffb703;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    .contact p {
+        color: #d1d1d1;
+        font-size: 1.1rem;
+        margin-bottom: 50px;
+        line-height: 1.6;
+    }
+
+    .contact-form {
+        background: linear-gradient(145deg, #101728, #0d1322);
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        transition: all 0.4s ease-in-out;
+    }
+
+    .contact-form:hover {
+        box-shadow: 0 10px 35px rgba(255, 183, 3, 0.2);
+        border-color: #ffb703;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        border: none;
+        background-color: #141b2d;
+        color: #f1f1f1;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px #1e90ff;
+        background-color: #1a2135;
+    }
+
+    .contact-form textarea {
+        resize: none;
+        height: 150px;
+    }
+
+    .contact-form button {
+        background: linear-gradient(90deg, #ffb703, #1e90ff);
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        padding: 14px 35px;
+        border-radius: 8px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .contact-form button:hover {
+        background: linear-gradient(90deg, #1e90ff, #ffb703);
+        transform: scale(1.05);
+        box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
+    }
+
+    @media (max-width: 768px) {
+        .contact {
+            padding: 60px 15px;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+        }
+
+        .contact-form {
+            padding: 30px 20px;
+        }
+    }
+</style>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Whether you have questions, feedback, or want to join MetroMuscle Gym — send us a message or drop by today.</p>
+
+    <form action="#" method="post" class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+{% endblock %}

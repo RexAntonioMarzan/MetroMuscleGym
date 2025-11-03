@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    /* ====== GENERAL STYLES ====== */
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #0a0f1c;
+        color: #f1f1f1;
+        margin: 0;
+        padding: 0;
+    }
+
+    section.pricing {
+        padding: 100px 20px;
+        text-align: center;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .pricing h2 {
+        font-size: 2.8rem;
+        color: #ffb703;
+        margin-bottom: 50px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* ====== PRICING CARDS ====== */
+    .pricing-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .card {
+        background: #101728;
+        border-radius: 16px;
+        padding: 40px 25px;
+        text-align: center;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 25px rgba(255, 183, 3, 0.2);
+    }
+
+    .card h3 {
+        font-size: 1.5rem;
+        color: #ffb703;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+
+    .card .price {
+        font-size: 1.6rem;
+        color: #1e90ff;
+        font-weight: 700;
+        margin: 15px 0;
+    }
+
+    .card ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+        text-align: left;
+    }
+
+    .card ul li {
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: #d1d1d1;
+        font-size: 0.95rem;
+    }
+
+    .card.popular {
+        background: linear-gradient(145deg, #1a2236, #11182a);
+        border: 2px solid #ffb703;
+        transform: scale(1.05);
+        box-shadow: 0 8px 25px rgba(255, 183, 3, 0.3);
+    }
+
+    .card.popular h3 {
+        color: #ffb703;
+        font-weight: 700;
+    }
+
+    /* ====== BUTTON STYLE ====== */
+    .join-btn {
+        display: inline-block;
+        background-color: #ffb703;
+        color: #0a0f1c;
+        text-transform: uppercase;
+        font-weight: 600;
+        margin-top: 25px;
+        padding: 12px 28px;
+        border-radius: 30px;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .join-btn:hover {
+        background-color: #ffa000;
+        transform: translateY(-3px);
+        box-shadow: 0 4px 15px rgba(255, 183, 3, 0.4);
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+        .pricing h2 {
+            font-size: 2rem;
+        }
+
+        .card {
+            padding: 30px 20px;
+        }
+    }
+</style>
+
+<section class="pricing">
+    <h2>Purchase a Package</h2>
+    <div class="pricing-cards">
+        <div class="card">
+            <h3>MetroLive Membership</h3>
+            <p class="price">₱999 / month</p>
+            <ul>
+                <li>Unlimited gym access</li>
+                <li>Free locker</li>
+                <li>1 guest pass/month</li>
+            </ul>
+            <a href="/join" class="join-btn">Join Now</a>
+        </div>
+
+        <div class="card popular">
+            <h3>MetroEasy Membership</h3>
+            <p class="price">₱1,499 / month</p>
+            <ul>
+                <li>All Basic features</li>
+                <li>Access to all classes</li>
+                <li>1 Personal Trainer session</li>
+            </ul>
+            <a href="/join" class="join-btn">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h3>MetroTrain Membership</h3>
+            <p class="price">₱2,499 / month</p>
+            <ul>
+                <li>All Pro features</li>
+                <li>Custom nutrition plan</li>
+                <li>Gym merchandise</li>
+            </ul>
+            <a href="/join" class="join-btn">Join Now</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

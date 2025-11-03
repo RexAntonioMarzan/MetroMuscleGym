@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    /* ====== General Page Styles ====== */
+    body {
+        font-family: 'Poppins', sans-serif;
+        color: #333;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f6fa;
+    }
+
+    /* ====== Hero Section ====== */
+    .hero {
+        background: linear-gradient(135deg, #0a2540 0%, #1e88e5 100%);
+        color: white;
+        text-align: center;
+        padding: 100px 20px;
+    }
+
+    .hero h2 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        letter-spacing: 1px;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+        color: #e0e0e0;
+    }
+
+    .cta-btn {
+        display: inline-block;
+        background-color: #ffb703;
+        color: #0a2540;
+        font-weight: 600;
+        text-transform: uppercase;
+        padding: 14px 32px;
+        border-radius: 30px;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .cta-btn:hover {
+        background-color: #ffa000;
+        transform: translateY(-3px);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ====== Features Section ====== */
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        padding: 80px 20px;
+        background-color: #fff;
+    }
+
+    .feature {
+        background-color: #f8fafc;
+        border-radius: 12px;
+        padding: 30px;
+        width: 300px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature h3 {
+        font-size: 1.5rem;
+        color: #1e88e5;
+        margin-bottom: 15px;
+    }
+
+    .feature p {
+        color: #555;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    /* ====== Responsive ====== */
+    @media (max-width: 768px) {
+        .hero {
+            padding: 60px 15px;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+        }
+
+        .features {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+
+<section class="hero">
+    <h2>Welcome to <span style="color: #ffb703;">MetroMuscle</span></h2>
+    <p>Your journey to strength, health, and confidence starts here.</p>
+    <a href="/pricing" class="cta-btn">Join Now</a>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <h3>🏋️‍♂️ Top Equipment</h3>
+        <p>Train with the latest fitness machines and a wide range of free weights to suit all levels.</p>
+    </div>
+    <div class="feature">
+        <h3>🤝 Expert Trainers</h3>
+        <p>Certified professionals committed to helping you achieve your fitness and wellness goals.</p>
+    </div>
+    <div class="feature">
+        <h3>🔥 24/7 Access</h3>
+        <p>Workout whenever it fits your lifestyle — day or night, we’re always open for you.</p>
+    </div>
+</section>
+
+{% endblock %}

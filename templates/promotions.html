@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #0a0f1c;
+        color: #f1f1f1;
+        margin: 0;
+        padding: 0;
+    }
+
+    section.promotions {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        text-align: center;
+    }
+
+    .promotions h2 {
+        font-size: 2.8rem;
+        color: #ffb703;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 60px;
+        position: relative;
+    }
+
+    .promotions h2::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 3px;
+        background: #1e90ff;
+        margin: 15px auto 0;
+        border-radius: 3px;
+    }
+
+    .promo {
+        background: linear-gradient(145deg, #101728, #0d1322);
+        border-radius: 16px;
+        padding: 35px 25px;
+        margin: 20px 0;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+        transition: all 0.4s ease-in-out;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .promo::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(120deg, rgba(255, 183, 3, 0.2), rgba(30, 144, 255, 0.2));
+        transition: all 0.6s ease;
+    }
+
+    .promo:hover::before {
+        left: 100%;
+    }
+
+    .promo:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 25px rgba(255, 183, 3, 0.2);
+        border-color: #ffb703;
+    }
+
+    .promo h3 {
+        color: #1e90ff;
+        font-size: 1.6rem;
+        margin-bottom: 10px;
+    }
+
+    .promo p {
+        color: #d1d1d1;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+        .promotions {
+            padding: 60px 15px;
+        }
+
+        .promotions h2 {
+            font-size: 2rem;
+        }
+
+        .promo {
+            padding: 25px 20px;
+        }
+    }
+</style>
+
+<section class="promotions">
+    <h2>Special Offers</h2>
+
+    <div class="promo">
+        <h3>🎉 New Year Promo</h3>
+        <p>Start the year strong! Sign up this January and get <strong>20% off any membership plan</strong>.</p>
+    </div>
+
+    <div class="promo">
+        <h3>🎅 Christmas Promo</h3>
+        <p>Celebrate the holidays with strength! Join this December and enjoy a <strong>25% discount</strong> on any plan.</p>
+    </div>
+
+    <div class="promo">
+        <h3>🎂 Birthday Promo</h3>
+        <p>It’s your special day! Get a <strong>5% discount</strong> on any membership when you sign up during your birthday month.</p>
+    </div>
+
+    <div class="promo">
+        <h3>👫 Bring a Friend</h3>
+        <p>Fitness is better together! Refer a friend and both receive <strong>one free week of gym access</strong>.</p>
+    </div>
+</section>
+
+{% endblock %}

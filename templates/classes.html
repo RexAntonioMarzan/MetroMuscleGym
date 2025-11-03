@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #0a0f1c;
+        color: #f1f1f1;
+        margin: 0;
+        padding: 0;
+    }
+
+    section.classes {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        text-align: center;
+    }
+
+    .classes h2 {
+        font-size: 2.8rem;
+        color: #ffb703;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 60px;
+    }
+
+    .class-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 35px;
+        justify-content: center;
+    }
+
+    .class {
+        background: linear-gradient(145deg, #101728, #0e1424);
+        border-radius: 16px;
+        padding: 35px 25px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        transition: all 0.4s ease-in-out;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        text-align: left;
+    }
+
+    .class:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 25px rgba(255, 183, 3, 0.2);
+        border-color: #ffb703;
+    }
+
+    .class h3 {
+        color: #1e90ff;
+        font-size: 1.5rem;
+        text-transform: uppercase;
+        margin-bottom: 15px;
+    }
+
+    .class p {
+        color: #d1d1d1;
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    @media (max-width: 768px) {
+        .classes {
+            padding: 60px 15px;
+        }
+
+        .classes h2 {
+            font-size: 2rem;
+        }
+
+        .class {
+            padding: 25px 20px;
+        }
+    }
+</style>
+
+<section class="classes">
+    <h2>Our MetroMuscle Classes</h2>
+    <div class="class-list">
+        <div class="class">
+            <h3>HIIT</h3>
+            <p>High-Intensity Interval Training burns calories fast and boosts cardiovascular endurance through quick bursts of intense exercise, such as sprinting or kettlebell swings, keeping your heart rate elevated.</p>
+        </div>
+
+        <div class="class">
+            <h3>Yoga</h3>
+            <p>Experience relaxation and strength through guided postures, breathing techniques, and meditation. Improve flexibility, balance, and mindfulness in every session.</p>
+        </div>
+
+        <div class="class">
+            <h3>Strength Training</h3>
+            <p>Build muscle and endurance using resistance bands, weights, and bodyweight exercises. Our sessions target all major muscle groups for total-body improvement.</p>
+        </div>
+
+        <div class="class">
+            <h3>Circuit Training</h3>
+            <p>Engage in fast-paced circuits combining endurance, resistance, and cardio exercises for maximum strength and stamina development.</p>
+        </div>
+
+        <div class="class">
+            <h3>Pilates</h3>
+            <p>Enhance your core strength, posture, and flexibility through low-impact, controlled movements focused on alignment and balance.</p>
+        </div>
+
+        <div class="class">
+            <h3>Zumba</h3>
+            <p>Dance your way to fitness with upbeat music and lively moves blending salsa, merengue, and hip-hop. Fun, energizing, and perfect for all levels.</p>
+        </div>
+
+        <div class="class">
+            <h3>CrossFit</h3>
+            <p>Challenge yourself with high-intensity functional workouts combining lifting, cardio, and bodyweight exercises for full-body power and endurance.</p>
+        </div>
+
+         <div class="class">
+            <h3>Calisthenics </h3>
+            <p>Calisthenics or callisthenics is a form of strength training that utilizes an individual's body weight as resistance to perform multi-joint, compound movements with little or no equipment.</p>
+        </div>
+
+        <div class="class">
+            <h3>Dance cardio </h3>
+            <p>improves cardiovascular health, coordination, and agility, and is a great mood booster for group participants.</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
